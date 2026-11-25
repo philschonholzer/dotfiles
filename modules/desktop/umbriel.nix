@@ -134,9 +134,17 @@ in
           "Mod+Shift+Y" = "spawn noctalia msg notification-invoke-latest";
           "Mod+Ctrl+Y" = "spawn noctalia msg notification-clear-active";
 
-          # Dictation
-          "Mod+G" = "spawn handy --toggle-transcription";
-          "Mod+Shift+G" = "spawn handy --toggle-post-process";
+          # Hold to record, release to transcribe. Do not toggle on key repeat.
+          "F24" = {
+            action = "spawn handy --toggle-transcription";
+            release = "spawn handy --toggle-transcription";
+            repeat = false;
+          };
+          "Shift+F24" = {
+            action = "spawn handy --toggle-post-process";
+            release = "spawn handy --toggle-post-process";
+            repeat = false;
+          };
 
           # Screenshots
           "Print" = "spawn noctalia msg screenshot-region";
