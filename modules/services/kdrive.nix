@@ -34,8 +34,8 @@
       # The updater stages the URL/hash change and runs nix flake check.
       # Commit pending changes to this file first, then rebuild/switch to apply the update.
       kdriveAppImage = pkgs.fetchurl {
-        url = "https://download.storage.infomaniak.com/drive/desktopclient/kDrive-3.8.8.1-amd64.AppImage";
-        sha256 = "0mswvfa9n0drw6j3dlif7vv7sl6n87lag0nw9arivks7dbg59645";
+        url = "https://download.storage.infomaniak.com/drive/desktopclient/kDrive-3.8.9.2-amd64.AppImage";
+        sha256 = "1pyrfdb4lb02jf1g04mfwv16cfz33kps1r9y9lrikb6p4xa4jlyq";
       };
       kdrivePkg = pkgs.writeShellScriptBin "kdrive" ''
         exec ${pkgs.appimage-run}/bin/appimage-run ${kdriveAppImage} "$@"
