@@ -5,7 +5,7 @@
     {
       home.packages = [
         (pkgs.writeShellApplication {
-          name = "update-clients";
+          name = "update-appimage-applications";
           runtimeInputs = with pkgs; [
             bash
             curl
@@ -16,7 +16,7 @@
             nixfmt
             gnused
           ];
-          text = builtins.readFile ./update-clients.sh;
+          text = builtins.readFile ./update-appimage-applications.sh;
         })
       ];
     };

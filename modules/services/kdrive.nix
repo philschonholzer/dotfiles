@@ -30,7 +30,7 @@
   flake.modules.homeManager.x86_64 =
     { pkgs, config, ... }:
     let
-      # Run `update-clients` and select kDrive to update the client.
+      # Run `update-appimage-applications` and select kDrive to update the client.
       # The updater stages the URL/hash change and runs nix flake check.
       # Commit pending changes to this file first, then rebuild/switch to apply the update.
       kdriveAppImage = pkgs.fetchurl {

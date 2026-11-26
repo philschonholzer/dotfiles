@@ -5,7 +5,7 @@
     let
       meowAppImage = pkgs.fetchurl {
         url = "https://meow.qfiber.co.il/api/v1/download/meow.AppImage";
-        # Run `update-clients` and select Meow to accept the download consent, fetch the latest
+        # Run `update-appimage-applications` and select Meow to accept the download consent, fetch the latest
         # AppImage, update this hash, format the file, stage the change, and
         # run `nix flake check`.
         sha256 = "1grq5lrqxl8i1jl1m6kk7pinp2w5wb2pb7whfn52xx0xza7y917m";
