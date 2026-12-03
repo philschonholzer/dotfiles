@@ -50,7 +50,10 @@ in
         include.optional.files = [ ];
 
         general = {
-          autostart = [ "noctalia" ];
+          autostart = [
+            "noctalia"
+            "handy --start-hidden"
+          ];
           focus_on_activate = true;
         };
 
