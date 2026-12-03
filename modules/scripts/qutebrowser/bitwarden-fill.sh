@@ -144,7 +144,10 @@ if [[ -z "${MANUAL_SELECTION:-}" ]]; then
 fi
 
 # Get credentials from rbw using JSON output
-ENTRY_JSON=$(rbw get "$ENTRY_NAME" --raw 2>/dev/null)
+if ! ENTRY_JSON=$(rbw get "$ENTRY_NAME" --raw); then
+  echo "message-error 'Failed to retrieve Bitwarden entry. See :process for details.'" >>"$QUTE_FIFO"
+  exit 1
+fi
 
 if [[ -z "$ENTRY_JSON" ]]; then
   echo "message-error 'Failed to retrieve entry for $ENTRY_NAME'" >>"$QUTE_FIFO"
