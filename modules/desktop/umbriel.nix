@@ -49,7 +49,10 @@ in
         include.files = [ ];
         include.optional.files = [ ];
 
-        general.autostart = [ "noctalia" ];
+        general = {
+          autostart = [ "noctalia" ];
+          focus_on_activate = true;
+        };
 
         input = {
           keyboard = {
