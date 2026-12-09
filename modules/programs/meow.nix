@@ -8,7 +8,7 @@
         # Run `update-appimage-applications` and select Meow to accept the download consent, fetch the latest
         # AppImage, update this hash, format the file, stage the change, and
         # run `nix flake check`.
-        sha256 = "1grq5lrqxl8i1jl1m6kk7pinp2w5wb2pb7whfn52xx0xza7y917m";
+        sha256 = "1cchhap9gvvlh1kk4rap56pagk9qs00jqiydka11851k1yrpbr7w";
       };
 
       meow = pkgs.writeShellScriptBin "meow-sip" ''
