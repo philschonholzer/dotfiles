@@ -37,7 +37,7 @@
         alacritty
         bitwarden-desktop
         telegram-desktop
-        gcr # displaying certificates and crypto UI, accessing key stores
+        gcr_3 # displaying certificates and crypto UI, accessing key stores
         keymapp
         p7zip
         fastfetch
