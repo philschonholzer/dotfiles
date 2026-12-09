@@ -136,7 +136,7 @@
               directory = "${config.home.homeDirectory}/Downloads/";
               prompt = false;
             };
-            open_dispatcher = if pkgs.stdenv.isLinux then "xdg-open" else "open";
+            open_dispatcher = if pkgs.stdenv.hostPlatform.isLinux then "xdg-open" else "open";
           };
 
           editor.command = [

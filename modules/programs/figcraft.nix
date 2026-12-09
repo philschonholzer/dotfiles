@@ -8,7 +8,7 @@
           name = "figcraft-wrapped";
           paths = [ inputs.artcraft.packages.${pkgs.stdenv.hostPlatform.system}.figcraft ];
           nativeBuildInputs = [ pkgs.makeWrapper ];
-          postBuild = lib.optionalString pkgs.stdenv.isLinux ''
+          postBuild = lib.optionalString pkgs.stdenv.hostPlatform.isLinux ''
             # rfd loads D-Bus dynamically to open the desktop portal's file picker.
             wrapProgram "$out/bin/figcraft" \
               --prefix LD_LIBRARY_PATH : "${lib.makeLibraryPath [ pkgs.dbus ]}"
