@@ -21,7 +21,6 @@
           audio.enable = true;
           alsa.enable = true;
           pulse.enable = true;
-          jack.enable = true;
           wireplumber.enable = true;
         };
         pulseaudio.enable = false;
@@ -49,6 +48,7 @@
         fuzzel
         nautilus
         pwvucontrol
+        pipewire.jack # Use pw-jack for applications that need JACK compatibility.
       ];
 
       fonts.packages = with pkgs; [
