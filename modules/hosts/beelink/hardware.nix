@@ -4,6 +4,7 @@
       config,
       lib,
       modulesPath,
+      pkgs,
       ...
     }:
     {
@@ -11,7 +12,7 @@
         (modulesPath + "/installer/scan/not-detected.nix")
       ];
       boot = {
-
+        kernelPackages = pkgs.linuxPackages_latest;
         initrd.availableKernelModules = [
           "nvme"
           "xhci_pci"
