@@ -10,6 +10,14 @@
 
   flake.modules.homeManager.genericLinux = { ... }: { };
 
+  flake.modules.homeManager.linux = { ... }: {
+    # Use Luciole through the FileChooser portal rather than Adwaita's dialog.
+    programs.qutebrowser.settings = {
+      qt.force_platformtheme = "xdgdesktopportal";
+      fileselect.handler = "default";
+    };
+  };
+
   flake.modules.homeManager.base =
     {
       pkgs,

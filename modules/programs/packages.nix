@@ -28,7 +28,6 @@
 
         # Comm
         fractal # Matrix client
-        (unstable.aerion.override { withOAuth = true; }) # Email client
         teams-for-linux
         linphonePackages.linphone-desktop
 

@@ -1,0 +1,24 @@
+--- a/internal/frontend/desktop/linux/window.c
++++ b/internal/frontend/desktop/linux/window.c
+@@ -768,4 +768,3 @@
+-    GtkWidget *dlgWidget = gtk_file_chooser_dialog_new(options->title, options->window, options->action,
+-                                                       "_Cancel", GTK_RESPONSE_CANCEL,
+-                                                       label, GTK_RESPONSE_ACCEPT,
+-                                                       NULL);
++    GtkFileChooserNative *dialog = gtk_file_chooser_native_new(options->title, options->window,
++                                                              options->action, label, "_Cancel");
++    gtk_native_dialog_set_modal(GTK_NATIVE_DIALOG(dialog), TRUE);
+@@ -773,3 +772,3 @@
+-    GtkFileChooser *fc = GTK_FILE_CHOOSER(dlgWidget);
++    GtkFileChooser *fc = GTK_FILE_CHOOSER(dialog);
+     // filters
+     if (options->filters != 0)
+@@ -818,1 +817,1 @@
+-    gint response = gtk_dialog_run(GTK_DIALOG(dlgWidget));
++    gint response = gtk_native_dialog_run(GTK_NATIVE_DIALOG(dialog));
+@@ -864,3 +863,4 @@
+-    gtk_widget_destroy(dlgWidget);
++    gtk_native_dialog_destroy(GTK_NATIVE_DIALOG(dialog));
++    g_object_unref(dialog);
+     free(options->title);
+ }
