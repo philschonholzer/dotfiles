@@ -20,8 +20,14 @@ in
     ];
   };
 
-  flake.modules.homeManager.beelink = { pkgs, ... }: {
+  flake.modules.homeManager.beelink = { lib, ... }: {
     programs.umbriel.settings = {
+      input.touchpad = {
+        tap = lib.mkForce true;
+        tap_and_drag = lib.mkForce true;
+        drag_lock = lib.mkForce "sticky";
+        natural_scroll = lib.mkForce true;
+      };
       input.mouse = {
         natural_scroll = true;
         left_handed = true;
