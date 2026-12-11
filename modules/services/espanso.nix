@@ -2,7 +2,6 @@
   flake.modules.homeManager.base = {
     services.espanso = {
       enable = true;
-      waylandSupport = true;
       configs.default.show_notifications = false;
       matches = {
         base = {
@@ -62,4 +61,19 @@
       };
     };
   };
+
+  flake.modules.homeManager.linux =
+    { lib, ... }:
+    {
+      services.espanso.waylandSupport = true;
+
+      # Wait for the session environment before Espanso selects X11 or Wayland.
+      systemd.user.services.espanso = {
+        Unit = {
+          PartOf = [ "graphical-session.target" ];
+          After = [ "graphical-session.target" ];
+        };
+        Install.WantedBy = lib.mkForce [ "graphical-session.target" ];
+      };
+    };
 }
