@@ -66,6 +66,7 @@ in
           touchpad = {
             tap = false;
             disable_while_typing = true;
+            scroll_factor = 1.5;
           };
           cursor = {
             follows_focus = true;
