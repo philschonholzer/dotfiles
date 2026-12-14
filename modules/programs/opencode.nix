@@ -36,6 +36,16 @@
                 "type" = "remote";
                 "url" = "https://mcp.trello.com/v1";
               };
+              "gridcraft" = {
+                "type" = "local";
+                "command" = [
+                  (lib.getExe' pkgs.unstable.gridcraft "gridcraft-cli")
+                  "mcp"
+                  "--connect"
+                  "7980"
+                ];
+                "protocol" = "legacy";
+              };
             }
             // lib.optionalAttrs (inputs.artcraft.packages ? ${pkgs.stdenv.hostPlatform.system}) {
               "figcraft" = {

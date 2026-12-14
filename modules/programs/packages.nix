@@ -83,7 +83,6 @@
         papers
         xournalpp
         unstable.pdfcraft
-        unstable.gridcraft
         unstable.wordcraft
 
         # Image editor and viewers
