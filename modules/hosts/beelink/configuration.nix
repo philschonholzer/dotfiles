@@ -24,8 +24,8 @@ in
     programs.umbriel.settings = {
       input.touchpad = {
         tap = lib.mkForce true;
-        tap_and_drag = lib.mkForce true;
-        drag_lock = lib.mkForce "sticky";
+        tap_and_drag = lib.mkForce false;
+        drag_lock = lib.mkForce "off";
         natural_scroll = lib.mkForce true;
       };
       input.mouse = {
