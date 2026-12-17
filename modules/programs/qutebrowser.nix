@@ -117,7 +117,10 @@
           ",M" = "hint links spawn mpv {hint-url}";
         };
         settings = {
+          new_instance_open_target = "window";
+
           tabs = {
+            tabs_are_windows = true;
             show = "multiple";
             indicator.width = 0;
             favicons.scale = 0.9;
