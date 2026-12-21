@@ -30,7 +30,7 @@
         lsof
         tree-sitter
         statix
-        nil
+        nixd
       ];
     };
 
