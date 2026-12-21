@@ -151,6 +151,13 @@ in
           "Mod+Shift+Y" = "spawn noctalia msg notification-invoke-latest";
           "Mod+Ctrl+Y" = "spawn noctalia msg notification-clear-active";
 
+          # Mac microphone key (F5 without Fn): press to start or stop recording.
+          "XF86AudioMicMute" = {
+            action = "spawn handy --toggle-transcription";
+            release = "spawn handy --toggle-transcription";
+            repeat = false;
+          };
+
           # Hold to record, release to transcribe. Do not toggle on key repeat.
           "F24" = {
             action = "spawn handy --toggle-transcription";
