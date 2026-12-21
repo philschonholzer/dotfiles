@@ -14,25 +14,9 @@ in
           self.modules.homeManager.nixos
           self.modules.homeManager.x86_64
           self.modules.homeManager.amd
-          self.modules.homeManager.beelink
         ];
       }
     ];
-  };
-
-  flake.modules.homeManager.beelink = { lib, ... }: {
-    programs.umbriel.settings = {
-      input.touchpad = {
-        tap = lib.mkForce true;
-        tap_and_drag = lib.mkForce false;
-        drag_lock = lib.mkForce "off";
-        natural_scroll = lib.mkForce true;
-      };
-      input.mouse = {
-        natural_scroll = true;
-        left_handed = true;
-      };
-    };
   };
 
   flake.modules.nixos.beelink = {

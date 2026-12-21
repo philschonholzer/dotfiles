@@ -58,16 +58,26 @@ in
         };
 
         input = {
+          device = [
+            {
+              name = "Apple MTP multi-touch";
+              tap = false;
+              disable_while_typing = true;
+            }
+            {
+              name = "ZSA Technology Labs Voyager Touchpad";
+              tap = true;
+              tap_and_drag = false;
+              drag_lock = "off";
+              natural_scroll = true;
+            }
+          ];
           keyboard = {
             layout = "us";
             variant = "altgr-intl";
             numlock_toggle = true;
           };
-          touchpad = {
-            tap = false;
-            disable_while_typing = true;
-            scroll_factor = 1.5;
-          };
+          touchpad.scroll_factor = 1.5;
           cursor = {
             follows_focus = true;
             hide_when_typing = true;
