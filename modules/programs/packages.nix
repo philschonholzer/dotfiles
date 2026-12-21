@@ -12,6 +12,7 @@
         freelens-bin
         onlyoffice-desktopeditors # Stable still permits the GTK2 dependency.
         losslesscut-bin
+        keymapp
       ];
     };
 
@@ -20,6 +21,11 @@
         unstable.blender
         ffmpeg-full
         xwayland-satellite
+      ];
+    };
+
+    linux = { pkgs, ... }: {
+      home.packages = with pkgs; [
       ];
     };
 
@@ -37,7 +43,6 @@
         bitwarden-desktop
         telegram-desktop
         gcr_3 # displaying certificates and crypto UI, accessing key stores
-        keymapp
         p7zip
         fastfetch
         gftp
