@@ -1,10 +1,6 @@
 // ARM/MacBook M2-specific configuration overrides
 // This file contains only the differences from niri-base.kdl
 
-spawn-at-startup "noctalia"
-
-// ARM-specific environment variable for software GL rendering
-
 input {
     mouse {
         natural-scroll
@@ -22,7 +18,6 @@ layout {
 }
 
 output "eDP-1" {
-    mode "3024x1890@120.000"
     scale 2
     position x=600 y=1200
 }

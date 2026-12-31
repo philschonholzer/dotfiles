@@ -2,6 +2,7 @@
   description = "Philip's NixOS / Darwin / Home Manager configuration";
 
   inputs = {
+    aurora.url = "github:aurora-silicon/nixos-aurora/channel-testing";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixpkgs-unstable";
     nix-colors.url = "github:misterio77/nix-colors";

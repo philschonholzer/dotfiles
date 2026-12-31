@@ -6,10 +6,10 @@
   perSystem = { ... }: {
     agenix-rekey = {
       nixosConfigurations = {
-        inherit (inputs.self.nixosConfigurations) beelink macbook-intel;
+        inherit (inputs.self.nixosConfigurations) beelink macbook-intel macbook-m2;
       };
       homeConfigurations = {
-        inherit (inputs.self.homeConfigurations) macbook-m2 darwin;
+        inherit (inputs.self.homeConfigurations) darwin;
       };
     };
   };
