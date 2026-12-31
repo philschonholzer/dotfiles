@@ -11,6 +11,14 @@
         package = pkgs.niri;
       };
 
+      # niri-flake publishes x86_64 builds; Nix still requires an exact store-path match.
+      nix.settings = lib.mkIf pkgs.stdenv.hostPlatform.isx86_64 {
+        extra-substituters = [ "https://niri.cachix.org" ];
+        extra-trusted-public-keys = [
+          "niri.cachix.org-1:Wv0OmO7PsuocRKzfDoJ3mulSl7Z6oezYhGhR+3W2964="
+        ];
+      };
+
       environment.sessionVariables = {
         # XDG_CURRENT_DESKTOP = "niri";
         XDG_SESSION_TYPE = "wayland";
