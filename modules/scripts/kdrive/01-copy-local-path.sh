@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
-# Nautilus script: Copy local relative path(s)
+# Luciole script: Copy local relative path(s)
 set -euo pipefail
 
-while IFS= read -r filepath; do
-  [[ -z "$filepath" ]] && continue
+[[ $# -gt 0 ]] || exit 0
+
+for filepath in "$@"; do
   rel="${filepath#"$HOME/kDrive"}"
   printf '%s\n' "$rel"
-done <<< "$NAUTILUS_SCRIPT_SELECTED_FILE_PATHS" \
+done \
   | head -c -1 \
   | wl-copy
 

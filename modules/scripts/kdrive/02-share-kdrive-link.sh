@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
-# Nautilus script: Share kDrive link
+# Luciole script: Share kDrive link
 set -euo pipefail
+
+[[ $# -gt 0 ]] || exit 0
 
 # shellcheck source=kdrive-lib.sh
 source "$KDRIVE_LIB"
 
 # Take only the first selected file
-filepath=$(head -n1 <<< "$NAUTILUS_SCRIPT_SELECTED_FILE_PATHS")
+filepath=$1
 [[ -z "$filepath" ]] && exit 1
 
 rel=$(kdrive_rel_path "$filepath")
