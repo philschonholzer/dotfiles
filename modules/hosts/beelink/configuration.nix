@@ -8,14 +8,6 @@ in
     modules = [
       self.modules.nixos.beelink
       self.modules.nixos.base
-      {
-        home-manager.users.philip.imports = [
-          self.modules.homeManager.base
-          self.modules.homeManager.nixos
-          self.modules.homeManager.x86_64
-          self.modules.homeManager.amd
-        ];
-      }
     ];
   };
 
@@ -23,6 +15,12 @@ in
     networking.hostName = "beelink";
 
     home-manager.users.philip = {
+      imports = with self.modules.homeManager; [
+        base
+        nixos
+        x86_64
+        amd
+      ];
       home.stateVersion = "25.05";
 
       programs.foot.settings.main.font = "JetBrainsMono Nerd Font Mono:size=12";
