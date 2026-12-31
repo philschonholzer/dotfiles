@@ -9,12 +9,20 @@
         "github.com" = {
           HostName = "github.com";
           User = "git";
-          IdentityFile = "~/.ssh/github_ed25519";
+          IdentityFile = [
+            "~/.ssh/yubikey.pub"
+            "~/.ssh/yubikey-nfc.pub"
+          ];
+          IdentitiesOnly = true;
         };
         "ssh.bitbucket.org" = {
           HostName = "ssh.bitbucket.org";
           User = "git";
-          IdentityFile = "~/.ssh/id_rsa_bb";
+          IdentityFile = [
+            "~/.ssh/yubikey.pub"
+            "~/.ssh/yubikey-nfc.pub"
+          ];
+          IdentitiesOnly = true;
         };
         "codeberg.org" = {
           HostName = "codeberg.org";

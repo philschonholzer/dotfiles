@@ -14,7 +14,12 @@
       };
     };
 
-    services.yubikey-agent.enable = true;
+    services = {
+      yubikey-agent = {
+        enable = true;
+        package = pkgs.unstable.yubikey-agent;
+      };
+    };
   };
   flake.modules.nixos.base = {
     # Needed for Yubikey
