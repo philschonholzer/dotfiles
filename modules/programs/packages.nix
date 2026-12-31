@@ -1,14 +1,8 @@
 { ... }: {
   flake.modules.homeManager = {
-    aarch64 = { pkgs, ... }: {
-      home.packages = with pkgs; [
-      ];
-    };
-
     x86_64 = { pkgs, ... }: {
       home.packages = with pkgs; [
         morgen
-        slack
         freelens-bin
         onlyoffice-desktopeditors # Stable still permits the GTK2 dependency.
         losslesscut-bin
@@ -21,11 +15,6 @@
         unstable.blender
         ffmpeg-full
         xwayland-satellite
-      ];
-    };
-
-    linux = { pkgs, ... }: {
-      home.packages = with pkgs; [
       ];
     };
 
