@@ -25,10 +25,6 @@
       url = "git+https://bitbucket.org/apptivateam/trello-tray.git?ref=main";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    niri-autoselect-portal = {
-      url = "git+https://codeberg.org/debugloop/niri-autoselect-portal.git";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     flake-parts.url = "github:hercules-ci/flake-parts";
     flake-parts.inputs.nixpkgs-lib.follows = "nixpkgs";
     import-tree.url = "github:denful/import-tree";

@@ -11,7 +11,7 @@
 
       xdg.portal = {
         enable = true;
-        config = lib.genAttrs [ "common" "umbriel" "niri" ] (_: {
+        config = lib.genAttrs [ "common" "umbriel" ] (_: {
           "org.freedesktop.impl.portal.FileChooser" = [
             "luciole"
             "gtk"

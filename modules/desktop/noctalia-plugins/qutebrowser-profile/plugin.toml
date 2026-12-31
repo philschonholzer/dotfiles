@@ -1,0 +1,10 @@
+id = "philip/qutebrowser-profile"
+name = "Qutebrowser profile"
+description = "Shows the active qutebrowser profile on Umbriel."
+version = "1.0.0"
+plugin_api = 54
+author = "philip"
+
+[[widget]]
+id = "profile"
+entry = "widget.luau"

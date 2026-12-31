@@ -39,10 +39,6 @@ in
       aurora.gnomeInitialSetup.enable = false;
       aurora.sep.greeterFingerprint.enable = false;
 
-      # Use Umbriel while Niri has to be built from source on this Mac.
-      programs.niri.enable = lib.mkForce false;
-      services.niri-autoselect-portal.enable = lib.mkForce false;
-
       # Preserve the primary group of the existing local account.
       users.users.philip.group = "philip";
       users.groups.philip = { };
@@ -63,7 +59,6 @@ in
           ];
 
           home.stateVersion = "25.11";
-          services.niri.configFile = ./niri.kdl;
 
           programs.umbriel.settings.output."eDP-1" = {
             scale = 2.0;

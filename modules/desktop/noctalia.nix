@@ -51,6 +51,7 @@ in
           start = [
             "workspaces"
             "active_window"
+            "qutebrowser_profile"
           ];
           thickness = 38;
           widget_spacing = 16;
@@ -308,7 +309,10 @@ in
         };
 
         plugins = {
-          enabled = [ "philip/trello" ];
+          enabled = [
+            "philip/trello"
+            "philip/qutebrowser-profile"
+          ];
 
           source = [
             {
@@ -325,6 +329,11 @@ in
               kind = "path";
               location = "~/.local/share/noctalia/plugins/philip";
               name = "my-local-plugins";
+            }
+            {
+              kind = "path";
+              location = ./noctalia-plugins;
+              name = "dotfiles";
             }
           ];
         };
@@ -418,6 +427,11 @@ in
 
           network = {
             show_label = false;
+          };
+
+          qutebrowser_profile = {
+            type = "philip/qutebrowser-profile:profile";
+            show_glyph = false;
           };
 
           ram = {
