@@ -22,8 +22,4 @@
       };
     };
   };
-
-  flake.modules.homeManager.keyd = { pkgs, ... }: {
-    home.packages = [ pkgs.keyd ];
-  };
 }

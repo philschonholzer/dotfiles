@@ -8,8 +8,6 @@
     '';
   };
 
-  flake.modules.homeManager.genericLinux = { ... }: { };
-
   flake.modules.homeManager.linux = { ... }: {
     # Use Luciole through the FileChooser portal rather than Adwaita's dialog.
     programs.qutebrowser.settings = {

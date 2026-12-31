@@ -12,12 +12,6 @@ in
       settings.session.default = "umbriel";
     };
   };
-  flake.modules.homeManager.genericLinux = { pkgs, ... }: {
-    programs.noctalia = {
-      package = pkgs.writeShellScriptBin "noctalia" "exec /usr/bin/noctalia \"$@\"";
-      checkConfig = false;
-    };
-  };
   flake.modules.homeManager.base = { ... }: {
     imports = [
       noctalia.homeModules.default

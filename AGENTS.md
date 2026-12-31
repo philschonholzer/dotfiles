@@ -1,4 +1,4 @@
-Is used in NixOS, Fedora (Home Manager) and Darwin. The config needs to work an all 3 platforms.
+This configuration is used on NixOS and Darwin. Keep both platforms working.
 
 The config is using the Dendritic pattern (see <https://dendrix.denful.dev/Dendritic.html>).
 

@@ -1,6 +1,6 @@
 # Personal environment configuration
 
-This repository manages system-wide and per-user environments across NixOS, Fedora, and macOS. This glossary defines the terms used to discuss and maintain those environments.
+This repository manages system-wide and per-user environments across NixOS and macOS. This glossary defines the terms used to discuss and maintain those environments.
 
 ## Language
 
@@ -13,7 +13,7 @@ A named configuration that can be selected and applied to a system or user envir
 _Avoid_: Host when referring to the configuration; bare configuration when the distinction matters.
 
 **Platform**:
-An operating-system environment this repository supports, currently NixOS, Fedora, or macOS. Platform support does not imply that every feature is available on that platform.
+An operating-system environment this repository supports, currently NixOS or macOS. Platform support does not imply that every feature is available on that platform.
 _Avoid_: Architecture when referring to the operating-system environment.
 
 **Architecture**:
@@ -28,10 +28,10 @@ _Avoid_: File or module when referring to the capability itself.
 The system-wide environment managed for a NixOS host. It can include home configurations.
 
 **Home configuration**:
-The per-user environment managed by this repository on NixOS, Fedora, or macOS. It does not imply management of the underlying operating system.
+The per-user environment managed by this repository on NixOS or macOS. It does not imply management of the underlying operating system.
 
 **Home Manager aspect**:
-A named grouping of per-user settings that can be combined with other aspects to form a home configuration. The Linux aspect contains settings shared by NixOS and other Linux environments, while the NixOS and generic Linux aspects contain settings specific to those environments.
+A named grouping of per-user settings that can be combined with other aspects to form a home configuration. The NixOS aspect includes the Linux desktop settings and adds integration with the system configuration.
 _Avoid_: Home Manager type when referring to a named grouping of settings.
 
 **Web app**:
