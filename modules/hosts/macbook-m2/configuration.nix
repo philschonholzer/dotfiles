@@ -13,6 +13,7 @@ in
       aurora.nixosModules.image
       aurora.nixosModules.installed
       self.modules.nixos.base
+      self.modules.nixos.arm64
       self.modules.nixos.keyd
       self.modules.nixos.macbook-m2
     ];
