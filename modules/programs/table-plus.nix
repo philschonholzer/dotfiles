@@ -36,8 +36,8 @@
     { pkgs, ... }:
     let
       tableplusAppImage = pkgs.fetchurl {
-        url = "https://tableplus.com/release/linux/arm64/TablePlus-aarch64.AppImage";
-        sha256 = "0b6mygwamwghrqi8lsdw9j205j8xfinqshzpk56s9k56nd8jgjcn";
+        url = "https://files.tableplus.com/linux/arm64/410/TablePlus-aarch64.AppImage";
+        hash = "sha256-jz3KWz6B4Nwyrf2IoRyiilMj8H8orDGo1Emy66D6cdI=";
       };
 
       tableplusEnv = pkgs.writeShellScriptBin "tableplus" ''
