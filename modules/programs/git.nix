@@ -13,6 +13,7 @@
           name = "Philip Schönholzer";
         };
         core = { };
+        url."git@github.com:".insteadOf = "https://github.com/";
         pull = {
           rebase = true;
         };
