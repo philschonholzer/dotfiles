@@ -310,7 +310,6 @@ in
 
         plugins = {
           enabled = [
-            "philip/trello"
             "philip/qutebrowser-profile"
           ];
 
@@ -324,11 +323,6 @@ in
               kind = "git";
               location = "https://github.com/noctalia-dev/community-plugins";
               name = "community";
-            }
-            {
-              kind = "path";
-              location = "~/.local/share/noctalia/plugins/philip";
-              name = "my-local-plugins";
             }
             {
               kind = "path";
