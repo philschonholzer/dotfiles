@@ -28,7 +28,8 @@
           "codeberg.org" = {
             HostName = "codeberg.org";
             User = "git";
-            IdentityFile = "~/.ssh/codeberg_ed25519";
+            IdentityFile = yubikeyIdentityFiles;
+            IdentitiesOnly = true;
           };
           "phischer" = {
             HostName = "91.214.190.25";
