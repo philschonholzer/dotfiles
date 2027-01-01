@@ -1,5 +1,5 @@
 {
-  description = "Philip's NixOS / Darwin / Home Manager configuration";
+  description = "Philip's NixOS / Home Manager configuration";
 
   inputs = {
     aurora.url = "github:aurora-silicon/nixos-aurora/channel-testing";

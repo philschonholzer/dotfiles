@@ -1,4 +1,4 @@
-This configuration is used on NixOS and Darwin. Keep both platforms working.
+This configuration is used on NixOS. Keep both x86_64-linux and aarch64-linux working.
 
 The config is using the Dendritic pattern (see <https://dendrix.denful.dev/Dendritic.html>).
 

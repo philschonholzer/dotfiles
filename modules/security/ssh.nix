@@ -3,7 +3,6 @@
     programs.ssh = {
       enable = true;
       enableDefaultConfig = false;
-      includes = [ "~/.colima/ssh_config" ];
 
       settings = {
         "github.com" = {
@@ -57,9 +56,7 @@
           ForwardAgent = true;
         };
         "*" = {
-          IgnoreUnknown = "AddKeysToAgent,UseKeychain";
           AddKeysToAgent = "yes";
-          UseKeychain = "yes";
         };
       };
     };

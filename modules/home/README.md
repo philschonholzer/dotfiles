@@ -5,7 +5,6 @@ Each home configuration imports `base` and its platform aspect:
 | Platform | Platform aspect | Inherits |
 | --- | --- | --- |
 | NixOS | `nixos` | `linux` |
-| macOS | `darwin` | No Linux settings |
 
 `linux.nix` connects the `nixos` platform aspect to `linux`, so individual
 hosts only need to import `nixos` alongside `base`.

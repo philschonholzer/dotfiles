@@ -1,13 +1,4 @@
 { inputs, ... }: {
-  flake.modules.homeManager.darwin = { pkgs, config, ... }: {
-    programs.qutebrowser.package = pkgs.writeShellScriptBin "qutebrowser" ''
-      exec /usr/bin/qutebrowser \
-        --basedir "${config.home.homeDirectory}/.local/share/qutebrowser-work" \
-        --config-py "${config.home.homeDirectory}/.config/qutebrowser/config.py" \
-        "$@"
-    '';
-  };
-
   flake.modules.homeManager.linux = { ... }: {
     # Use Luciole through the FileChooser portal rather than Adwaita's dialog.
     programs.qutebrowser.settings = {
@@ -145,7 +136,7 @@
               directory = "${config.home.homeDirectory}/Downloads/";
               prompt = false;
             };
-            open_dispatcher = if pkgs.stdenv.hostPlatform.isLinux then "xdg-open" else "open";
+            open_dispatcher = "xdg-open";
           };
 
           editor.command = [
