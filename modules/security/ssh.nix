@@ -34,13 +34,15 @@
           "phischer" = {
             HostName = "91.214.190.25";
             User = "debian";
-            IdentityFile = "~/.ssh/infomaniak_ed25519";
+            IdentityFile = yubikeyIdentityFiles;
+            IdentitiesOnly = true;
             ForwardAgent = true;
           };
           "phischer-build" = {
             HostName = "193.108.54.25";
             User = "debian";
-            IdentityFile = "~/.ssh/infomaniak-phischer-build-server";
+            IdentityFile = yubikeyIdentityFiles;
+            IdentitiesOnly = true;
             ForwardAgent = true;
           };
           "macmini" = {
