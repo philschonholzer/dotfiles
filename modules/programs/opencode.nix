@@ -89,7 +89,7 @@
               "model" = "github-copilot/claude-opus-5.5";
             };
             "build" = {
-              "model" = "github-copilot/gpt-6.1-sol";
+              "model" = "github-copilot/gpt-6.2-sol";
             };
           };
         };
